@@ -1,0 +1,59 @@
+#	type	name	page number
+1	mantra	i belong	28
+2	mantra	i am allowed to take up space	29
+3	mantra	i accept myself	30
+4	mantra	i have the power within me	31
+5	mantra	i am truly unique	32
+6	mantra	i will stand up for myself	33
+7	mantra	i am proud of myself	34
+8	mantra	i deserve happiness	35
+9	mantra	i will protect my energy	36
+10	mantra	i trust my inner self	37
+11	mantra	i will be kind to myself	38
+12	mantra	i am aligned with the universe	39
+13	mantra	i will own my decisions	40
+14	mantra	i am open to change	41
+15	manifestation	i make my own luck	44
+16	manifestation	i am manifesting every day	45
+17	manifestation	i am the energy i want to attract	46
+18	manifestation	i know good things are coming	47
+19	manifestation	i will find the beauty in today	48
+20	manifestation	i can make it through the dark days	49
+21	manifestation	i am not afraid of failure	50
+22	manifestation	i am always learning	51
+23	gratitude	i am surrounded by love	54
+24	gratitude	i have people that cherish me & i them	55
+25	gratitude	i am grateful for all i have	56
+26	gratitude	i am perfectly imperfect	57
+27	gratitude	i will takr a moment to be still	58
+28	gratitude	i have everthing i need	59
+29	gratitude	i am proud to be who i am	60
+30	gratitude	i cherish my connection with nature	61
+31	reflection	i will allow myself to change & grow	64
+32	reflection	i know the light always follows the dark	65
+33	reflection	i will be true to who i am	66
+34	reflection	i embrace all opportunities	67
+35	reflection	i find inspiration all around me	68
+36	reflection	i will embrace rest	69
+37	reflection	i am creating my own path	70
+38	reflection	i will take a moment to reflect	71
+39	reflection	i am safe to share my feelings	72
+40	reflection	i embrace a fresh start tomorrow	73
+41	astrological	i will succeed	76
+42	astrological	i am capable of anything	77
+43	astrological	i will choose kindness	78
+44	astrological	i follow my ambitions	79
+45	astrological	i can rely on myself	80
+46	astrological	i will stay curious	81
+47	astrological	i am full of creativity	82
+48	astrological	i am brave	83
+49	astrological	i welcome wisdom	84
+50	astrological	i have inner peace	85
+51	astrological	i bring passion to all i do	86
+52	astrological	i look forward to each day	87
+
+mantra	cards to repeat each day
+manifestation	cards to realize your intentions
+gratitude	cards to inspire thankfulness
+reflection	cards for contemplation
+astrological	cards inspired by the signs

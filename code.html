@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Celestial Flora - Page Finder</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#eebd2b",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#181611",
+                        "mystic-purple": "#392d4d",
+                    },
+                    fontFamily: {
+                        "display": ["Newsreader", "serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Newsreader', serif;
+        }
+
+        .glass-panel {
+            background: rgba(24, 22, 17, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(238, 189, 43, 0.15);
+        }
+
+        .mystic-gradient {
+            background: radial-gradient(circle at center, rgba(189, 147, 249, 0.15) 0%, rgba(24, 22, 17, 0) 70%);
+        }
+
+        @keyframes fadeInScale {
+            from {
+                opacity: 0;
+                transform: scale(0.95);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        .animate-premium {
+            animation: fadeInScale 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+    </style>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex flex-col selection:bg-primary/30">
+    <div
+        class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden">
+        <div class="layout-container flex h-full grow flex-col">
+            <!-- Header -->
+            <header
+                class="flex items-center justify-between whitespace-nowrap border-b border-solid border-primary/20 px-6 md:px-20 py-4 glass-panel sticky top-0 z-50">
+                <div class="flex items-center gap-4 text-primary">
+                    <div class="size-8">
+                        <svg class="w-full h-full" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                            <g clip-path="url(#clip0_6_330)">
+                                <path clip-rule="evenodd"
+                                    d="M24 0.757355L47.2426 24L24 47.2426L0.757355 24L24 0.757355ZM21 35.7574V12.2426L9.24264 24L21 35.7574Z"
+                                    fill="currentColor" fill-rule="evenodd"></path>
+                            </g>
+                            <defs>
+                                <clippath id="clip0_6_330">
+                                    <rect fill="white" height="48" width="48"></rect>
+                                </clippath>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h2
+                        class="text-slate-900 dark:text-slate-100 text-xl font-bold leading-tight tracking-tight font-display italic">
+                        Celestial Flora</h2>
+                </div>
+                <div class="flex flex-1 justify-end gap-4 items-center">
+                    <span
+                        class="material-symbols-outlined text-primary cursor-pointer hover:scale-110 transition-transform">menu_book</span>
+                    <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 border border-primary/30"
+                        data-alt="User profile avatar close up"
+                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDG7zGVFWKlprRGaCNzDOqdghHPHM8xmQd3L4Hy47Djle3zZxu1nRpkUqIp3nQo0cZ9jr0u7fToSuMi6Z-Q9AfBIoNdT7wd1in3Wk2J85XSB_VVDDnSmYhjxkqso0Mdc2fT8bFyhlyKpZaWJoaf2BmRm9E1mYq7i3mUC99yLxhzcoHLy1TXuvkjXoxtq5chhR81M4FK2mA73tcDVV3DSlITc-ct60JBszQ14TYDwfal5rBR_APXje2yyIRPPuHgFL1IH3p0YmaXbWw");'>
+                    </div>
+                </div>
+            </header>
+            <!-- Main Selection Area -->
+            <main class="flex-1 flex flex-col items-center justify-center px-4 md:px-20 py-10 relative">
+                <div class="absolute inset-0 mystic-gradient pointer-events-none"></div>
+                <div class="layout-content-container flex flex-col max-w-[800px] w-full flex-1 z-10">
+                    <!-- Selected Card Display (Active State Example: White Lotus) -->
+                    <!-- In a real app, this would toggle based on selection. For now, showing the prominent selection UI -->
+                    <div class="flex flex-col items-center text-center space-y-6">
+                        <div class="@container w-full max-w-md mx-auto">
+                            <div class="@[480px]:px-4 @[480px]:py-3">
+                                <div class="w-full aspect-[3/4] bg-center bg-no-repeat bg-cover flex flex-col justify-end overflow-hidden bg-background-dark/50 rounded-2xl border border-primary/30 shadow-2xl shadow-primary/10 transition-all duration-700 animate-premium"
+                                    data-alt="Celestial card deck cover"
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBpIBoEBvixJBzh53Fykma0nsSrVSWeJgJSWPlybJsU8MPfI2FBzjcTAu2-U9NuxE15qIN-idbnQaGwUlbnyhyv5YoiiEjIAkGp8Wdtfbq-NWGvPBtdFjbgAaRBz1Xitj7rJhBSr3z4w5x4Fh3BMpwqkHHDHNRXp4tJZFjrNOogZsAWDC3D5edn0UzmDzkxHCOPQ6Xk1aorP3BunMGz5OC-l4kY9iuQPfJXLOpAgLLS6xJKxdep77kKKl7wQSL7AsVCtWuGOevlTFQ");'>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Card Info (Hidden by default or shown when item selected) -->
+                        <div class="space-y-2 mt-8">
+                            <h1 id="cardDisplayTitle"
+                                class="text-slate-900 dark:text-slate-100 tracking-tight text-5xl md:text-6xl font-bold leading-tight font-display italic">
+                                White Lotus</h1>
+                            <h2 id="cardDisplayType"
+                                class="text-primary text-xl font-medium leading-tight tracking-widest uppercase pb-4 opacity-80">
+                                Mantra — cards to repeat each day</h2>
+                            <div class="flex flex-col items-center gap-2 p-6 border-t border-primary/10">
+                                <span
+                                    class="text-slate-400 dark:text-slate-500 uppercase tracking-[0.3em] text-xs font-bold">Guidebook
+                                    Entry</span>
+                                <p id="cardDisplayPage"
+                                    class="text-primary text-6xl font-black leading-tight tracking-tighter">PAGE 1</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Search / Utility Area -->
+                    <div class="mt-16 w-full max-w-lg mx-auto relative glass-panel rounded-2xl p-1 shadow-2xl">
+                        <div class="relative group">
+                            <span
+                                class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-primary/60 group-focus-within:text-primary transition-colors">search</span>
+                            <input id="searchInput" autocomplete="off"
+                                class="w-full bg-transparent border-none rounded-xl py-5 pl-12 pr-4 text-lg focus:outline-none focus:ring-0 transition-all font-display text-slate-900 dark:text-slate-100 placeholder:text-slate-400 dark:placeholder:text-slate-600"
+                                placeholder="Search card name or index..." type="text" />
+                        </div>
+                        <!-- Results Suggestion Popover -->
+                        <div id="searchResults"
+                            class="hidden absolute bottom-full mb-3 left-0 right-0 glass-panel rounded-xl overflow-hidden shadow-2xl z-20">
+                            <div id="resultsList" class="p-2 space-y-1">
+                                <!-- Dynamic Results Here -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+            <!-- Footer Utility Navigation -->
+            <footer class="px-6 md:px-20 py-8 border-t border-primary/10 text-center">
+                <p class="text-slate-500 dark:text-slate-400 text-sm font-display italic">
+                    Designed for the seekers of botanical wisdom.
+                    <br />
+                    <span class="text-primary/60">Celestial Flora Affirmations © 2024</span>
+                </p>
+            </footer>
+            <script>
+                const cardData = [
+                    { id: 1, type: "mantra", name: "i belong", page: 28 },
+                    { id: 2, type: "mantra", name: "i am allowed to take up space", page: 29 },
+                    { id: 3, type: "mantra", name: "i accept myself", page: 30 },
+                    { id: 4, type: "mantra", name: "i have the power within me", page: 31 },
+                    { id: 5, type: "mantra", name: "i am truly unique", page: 32 },
+                    { id: 6, type: "mantra", name: "i will stand up for myself", page: 33 },
+                    { id: 7, type: "mantra", name: "i am proud of myself", page: 34 },
+                    { id: 8, type: "mantra", name: "i deserve happiness", page: 35 },
+                    { id: 9, type: "mantra", name: "i will protect my energy", page: 36 },
+                    { id: 10, type: "mantra", name: "i trust my inner self", page: 37 },
+                    { id: 11, type: "mantra", name: "i will be kind to myself", page: 38 },
+                    { id: 12, type: "mantra", name: "i am aligned with the universe", page: 39 },
+                    { id: 13, type: "mantra", name: "i will own my decisions", page: 40 },
+                    { id: 14, type: "mantra", name: "i am open to change", page: 41 },
+                    { id: 15, type: "manifestation", name: "i make my own luck", page: 44 },
+                    { id: 16, type: "manifestation", name: "i am manifesting every day", page: 45 },
+                    { id: 17, type: "manifestation", name: "i am the energy i want to attract", page: 46 },
+                    { id: 18, type: "manifestation", name: "i know good things are coming", page: 47 },
+                    { id: 19, type: "manifestation", name: "i will find the beauty in today", page: 48 },
+                    { id: 20, type: "manifestation", name: "i can make it through the dark days", page: 49 },
+                    { id: 21, type: "manifestation", name: "i am not afraid of failure", page: 50 },
+                    { id: 22, type: "manifestation", name: "i am always learning", page: 51 },
+                    { id: 23, type: "gratitude", name: "i am surrounded by love", page: 54 },
+                    { id: 24, type: "gratitude", name: "i have people that cherish me & i them", page: 55 },
+                    { id: 25, type: "gratitude", name: "i am grateful for all i have", page: 56 },
+                    { id: 26, type: "gratitude", name: "i am perfectly imperfect", page: 57 },
+                    { id: 27, type: "gratitude", name: "i will takr a moment to be still", page: 58 },
+                    { id: 28, type: "gratitude", name: "i have everthing i need", page: 59 },
+                    { id: 29, type: "gratitude", name: "i am proud to be who i am", page: 60 },
+                    { id: 30, type: "gratitude", name: "i cherish my connection with nature", page: 61 },
+                    { id: 31, type: "reflection", name: "i will allow myself to change & grow", page: 64 },
+                    { id: 32, type: "reflection", name: "i know the light always follows the dark", page: 65 },
+                    { id: 33, type: "reflection", name: "i will be true to who i am", page: 66 },
+                    { id: 34, type: "reflection", name: "i embrace all opportunities", page: 67 },
+                    { id: 35, type: "reflection", name: "i find inspiration all around me", page: 68 },
+                    { id: 36, type: "reflection", name: "i will embrace rest", page: 69 },
+                    { id: 37, type: "reflection", name: "i am creating my own path", page: 70 },
+                    { id: 38, type: "reflection", name: "i will take a moment to reflect", page: 71 },
+                    { id: 39, type: "reflection", name: "i am safe to share my feelings", page: 72 },
+                    { id: 40, type: "reflection", name: "i embrace a fresh start tomorrow", page: 73 },
+                    { id: 41, type: "astrological", name: "i will succeed", page: 76 },
+                    { id: 42, type: "astrological", name: "i am capable of anything", page: 77 },
+                    { id: 43, type: "astrological", name: "i will choose kindness", page: 78 },
+                    { id: 44, type: "astrological", name: "i follow my ambitions", page: 79 },
+                    { id: 45, type: "astrological", name: "i can rely on myself", page: 80 },
+                    { id: 46, type: "astrological", name: "i will stay curious", page: 81 },
+                    { id: 47, type: "astrological", name: "i am full of creativity", page: 82 },
+                    { id: 48, type: "astrological", name: "i am brave", page: 83 },
+                    { id: 49, type: "astrological", name: "i welcome wisdom", page: 84 },
+                    { id: 50, type: "astrological", name: "i have inner peace", page: 85 },
+                    { id: 51, type: "astrological", name: "i bring passion to all i do", page: 86 },
+                    { id: 52, type: "astrological", name: "i look forward to each day", page: 87 }
+                ];
+
+                const typeDefinitions = {
+                    "mantra": "cards to repeat each day",
+                    "manifestation": "cards to realize your intentions",
+                    "gratitude": "cards to inspire thankfulness",
+                    "reflection": "cards for contemplation",
+                    "astrological": "cards inspired by the signs"
+                };
+
+                const searchInput = document.getElementById('searchInput');
+                const searchResults = document.getElementById('searchResults');
+                const resultsList = document.getElementById('resultsList');
+                const cardTitle = document.getElementById('cardDisplayTitle');
+                const cardType = document.getElementById('cardDisplayType');
+                const cardPage = document.getElementById('cardDisplayPage');
+
+                function updateDisplay(card) {
+                    cardTitle.textContent = card.name;
+                    const typeDef = typeDefinitions[card.type] || "";
+                    cardType.textContent = `${card.type.charAt(0).toUpperCase() + card.type.slice(1)} — ${typeDef}`;
+                    cardPage.textContent = `PAGE ${card.page}`;
+                    searchResults.classList.add('hidden');
+                    searchInput.value = "";
+                }
+
+                searchInput.addEventListener('input', (e) => {
+                    const query = e.target.value.toLowerCase().trim();
+                    if (!query) {
+                        searchResults.classList.add('hidden');
+                        return;
+                    }
+
+                    const filtered = cardData.filter(card =>
+                        card.name.toLowerCase().includes(query) ||
+                        card.type.toLowerCase().includes(query) ||
+                        card.page.toString().includes(query)
+                    ).slice(0, 8);
+
+                    if (filtered.length > 0) {
+                        resultsList.innerHTML = filtered.map(card => `
+                <div class="flex items-center justify-between p-3 hover:bg-primary/10 rounded-lg cursor-pointer transition-colors border-b border-primary/5 last:border-0" onclick='updateDisplay(${JSON.stringify(card)})'>
+                    <div class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-primary text-sm">filter_vintage</span>
+                        <span class="font-display text-lg capitalize">${card.name}</span>
+                    </div>
+                    <span class="text-primary font-bold">p. ${card.page}</span>
+                </div>
+            `).join('');
+                        searchResults.classList.remove('hidden');
+                    } else {
+                        searchResults.classList.add('hidden');
+                    }
+                });
+
+                // Close search results when clicking outside
+                document.addEventListener('click', (e) => {
+                    if (!searchInput.contains(e.target) && !searchResults.contains(e.target)) {
+                        searchResults.classList.add('hidden');
+                    }
+                });
+            </script>
+        </div>
+    </div>
+</body>
+
+</html>
